@@ -1,0 +1,35 @@
+music = {
+    # English
+    "stealth": "https://www.youtube.com/watch?v=f_9NLcyAblY",
+    "believer": "https://www.youtube.com/watch?v=7wtfhZwyrcc",
+    "rockstar": "https://www.youtube.com/watch?v=UceaB4D0jpo",
+    "thunder": "https://www.youtube.com/watch?v=fKopy74weus",
+    "enemy": "https://www.youtube.com/watch?v=D9G1VOjN_84",
+    "unstoppable": "https://www.youtube.com/watch?v=YaEG2aWJnZ8",
+    "shape of you": "https://www.youtube.com/watch?v=JGwWNGJdvx8",
+    "perfect": "https://www.youtube.com/watch?v=2Vv-BfVoq4g",
+    "faded": "https://www.youtube.com/watch?v=60ItHLz5WEA",
+    "senorita": "https://www.youtube.com/watch?v=Pkh8UtuejGw",
+
+    # Hindi
+    "kesariya": "https://www.youtube.com/watch?v=BddP6PYo2gs",
+    "heeriye": "https://www.youtube.com/watch?v=RLzC55ai0eo",
+    "sajni": "https://www.youtube.com/watch?v=JxkWugbH4qo",
+    "apna bana le": "https://www.youtube.com/watch?v=ElZfdU54Cp8",
+    "tum hi ho": "https://www.youtube.com/watch?v=Umqb9KENgmk",
+    "chaleya": "https://www.youtube.com/watch?v=VAdGW7QDJiU",
+    "agar tum saath ho": "https://www.youtube.com/watch?v=sK7riqg2mr4",
+    "raataan lambiyan": "https://www.youtube.com/watch?v=gvyUuxdRdR4",
+    "shayad": "https://www.youtube.com/watch?v=MJyKN-8UncM",
+    "kaise hua": "https://www.youtube.com/watch?v=WWXm39leYew",
+    "o mahi": "https://www.youtube.com/watch?v=0P6Aw1ZtrvA",
+    "satranga": "https://www.youtube.com/watch?v=HrnrqYxYrbk",
+    "pal pal dil ke paas": "https://www.youtube.com/watch?v=AMuRRXCuy-4",
+    "tere vaaste": "https://www.youtube.com/watch?v=5Eqb_-j3FDA",
+    "tu hai kahan": "https://www.youtube.com/watch?v=AX6OrbgS8lI",
+    "husn": "https://www.youtube.com/watch?v=gJLVTKhTnog",
+    "ilahi": "https://www.youtube.com/watch?v=fdubeMFwuGs",
+    "tum se hi": "https://www.youtube.com/watch?v=mt9xg0mmt28",
+    "khairiyat": "https://www.youtube.com/watch?v=hoNb6HuNmU0",
+    "kabira": "https://www.youtube.com/watch?v=jHNNMj5bNQw"
+}
